@@ -1,0 +1,6 @@
+metadata:
+  name: demo-angular-12
+
+spec:
+  destination:
+    namespace: 

@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-angular-12
+  description: demo-angular-12
+  annotations:
+    github.com/project-slug: udhayakiran-2609/demo-angular-12
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: demo-angular-12
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/demo-angular-12

@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: demo-angular-12
+  labels:
+    backstage.io/kubernetes-id: demo-angular-12
+spec:
+  selector:
+    app: demo-angular-12
+
+  ports:
+  - port: 80
+    targetPort: 80
+
+  type: ClusterIP

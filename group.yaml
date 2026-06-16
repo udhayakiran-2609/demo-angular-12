@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: demo-angular-12
+  description: demo-angular-12
+spec:
+  type: team
+  profile:
+    displayName: 
+  children: []
